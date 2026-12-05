@@ -155,7 +155,7 @@ System Design, Design Patterns, OOP, and Software Engineering learning repositor
 
 ## 🤝 Connect With Me
 
-- LinkedIn: YOUR_LINKEDIN_URL
+- LinkedIn: https://www.linkedin.com/in/mayank-joshi-2bab2a198/
 - GitHub: https://github.com/Mayank-Joshi-abc
 
 ---
