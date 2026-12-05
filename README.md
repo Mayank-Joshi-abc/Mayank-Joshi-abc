@@ -1,6 +1,6 @@
 # Hi there 👋, I'm Mayank Joshi
 
-### QA Automation Engineer → Software Engineer → AI Engineer
+### QA Automation Engineer | Java Developer | Playwright Automation | AI Engineering Enthusiast
 
 I'm a QA Automation Engineer passionate about building reliable software, scalable test automation frameworks, and AI-powered applications.
 
