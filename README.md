@@ -115,4 +115,49 @@ My core strength is Java-based automation development, and I enjoy building scal
 ## 🚧 Featured Projects
 
 ### 🔹 Playwright Automation Framework
-Enterprise-
+Enterprise-grade test automation framework using Playwright and TypeScript.
+
+### 🔹 API Automation Framework
+Scalable REST API automation framework with reporting and CI/CD integration.
+
+### 🔹 DSA in Java
+Solutions and notes covering Data Structures, Algorithms, and coding interview preparation.
+
+### 🔹 AI Resume Analyzer
+AI-powered application for resume evaluation and feedback generation.
+
+### 🔹 RAG Chatbot
+Knowledge-based chatbot using Retrieval-Augmented Generation techniques.
+
+### 🔹 Software Engineering Notes
+System Design, Design Patterns, OOP, and Software Engineering learning repository.
+
+---
+
+## 📊 GitHub Stats
+
+![Mayank's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Mayank-Joshi-abc&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Mayank-Joshi-abc&layout=compact&theme=tokyonight)
+
+---
+
+## 🎯 2027 Goals
+
+- Build Production-Ready Playwright Framework
+- Strengthen Data Structures & Algorithms
+- Develop Backend Engineering Skills
+- Contribute to Open Source Projects
+- Build AI-Powered Applications
+- Create End-to-End Software Engineering Portfolio Projects
+
+---
+
+## 🤝 Connect With Me
+
+- LinkedIn: YOUR_LINKEDIN_URL
+- GitHub: https://github.com/Mayank-Joshi-abc
+
+---
+
+> "Consistency beats intensity. Small improvements and regular commits create strong engineers."
