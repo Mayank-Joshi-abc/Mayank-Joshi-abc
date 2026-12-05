@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Mayank Joshi
 
-<!--
-**Mayank-Joshi-abc/Mayank-Joshi-abc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineer with 3+ years of experience in Automation Testing, Software Quality Engineering, and Enterprise Applications.
 
-Here are some ideas to get you started:
+## Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Java
+- Python
+- SQL
+- Playwright
+- Selenium
+- REST Assured
+- TestNG
+- Jenkins
+- GitHub Actions
+- Generative AI
+- Prompt Engineering
+
+## Certifications
+
+- Google Vertex AI Fundamentals
+- Generative AI Fundamentals
+- Prompt Engineering
+- Claude Foundation Certification
+
+## Current Focus
+
+- Playwright Automation
+- Python Development
+- Generative AI
+- RAG Applications
+- AI Agents
+
+## Connect
+
+- LinkedIn: https://linkedin.com/in/mayank-joshi-2bab2a198
